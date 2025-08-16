@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevOps Tools</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .tools-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 2rem;
+      padding: 2rem;
+    }
+
+    .tool {
+      flex: 0 1 calc(45% - 2rem);
+      background-color: #e3f2fd;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+
+    .tool:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(33, 150, 243, 0.7);
+    }
+
+    .tool a {
+      text-decoration: none;
+      color: #0d47a1;
+      font-size: 1.2rem;
+      display: inline-block;
+      margin-top: 0.5rem;
+    }
+
+    .certification {
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1><i class="fas fa-tools"></i> Explore DevOps Tools</h1>
+    
+    <nav>
+        <ul>
+          <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+          <li><a href="tools.html"><i class="fas fa-tools"></i> Tools</a></li>
+          <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+        </ul>
+      </nav>
+  </header>
+
+  <main>
+    <div class="tools-container">
+      <div class="tool">
+        <i class="fab fa-docker fa-2x"></i>
+        <p><strong>Docker</strong></p>
+        <a href="https://www.docker.com" target="_blank">Visit Docker</a>
+        <div class="certification">Certification: Docker Certified Associate</div>
+      </div>
+
+      <div class="tool">
+        <i class="fab fa-kubernetes fa-2x"></i>
+        <p><strong>Kubernetes</strong></p>
+        <a href="https://kubernetes.io" target="_blank">Visit Kubernetes</a>
+        <div class="certification">Certification: CKA (Certified Kubernetes Administrator)</div>
+      </div>
+
+      <div class="tool">
+        <i class="fab fa-aws fa-2x"></i>
+        <p><strong>AWS</strong></p>
+        <a href="https://aws.amazon.com" target="_blank">Visit AWS</a>
+        <div class="certification">Certification: AWS Certified DevOps Engineer</div>
+      </div>
+
+      <div class="tool">
+        <i class="fa-solid fa-code-branch fa-2x"></i>
+        <p><strong>Git</strong></p>
+        <a href="https://git-scm.com" target="_blank">Visit Git</a>
+        <div class="certification">Certification: GitHub Foundations by GitHub</div>
+      </div>
+    </div>
+  </main>
+</body>
+<footer>
+    <p>&copy; 2025 DevOps Tools Hub</p>
+  </footer>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore top DevOps tools and certifications with interactive content." />
+  <meta name="keywords" content="DevOps, Tools, Docker, Kubernetes, CI/CD, Cloud, Certification" />
+  <meta name="author" content="Rishi Prasad" />
+  <title>DevOps Tools Hub</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans&family=Roboto+Slab&display=swap" rel="stylesheet">
+</head>
+
+<body>
+ 
+  <header>
+    <h1><i class="fa-solid fa-screwdriver-wrench"></i> DevOps Tools Hub</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="tools.html"><i class="fas fa-tools"></i> Tools</a></li>
+        <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="marquee-bar">
+    <marquee behavior="scroll" direction="left" scrollamount="6">
+      Welcome to the <span class="highlight">DevOps Tools Hub</span> – Learn, Build, Certify!
+    </marquee>
+  </div>
+
+  <main style="max-width: 1000px; margin: 2rem auto;">
+    <div class="content-wrapper" style="display: flex; flex-wrap: wrap; gap: 2rem; margin-bottom: 2rem;">
+      <section class="intro section-box" style="flex: 2; min-width: 250px;">
+        <h2>Introduction to DevOps</h2>
+        <p>DevOps is a collaborative approach combining development and operations to automate and integrate the software delivery process. It enables faster development cycles, high deployment frequency, and reliable releases.</p>
+      </section>
+
+      <aside class="certifications section-box" style="
+        flex: 1;
+        background-color: #e0f7fa;
+        padding: 1rem;
+        border-left: 4px solid #00bcd4;
+        border-radius: 8px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      ">
+        <h3 style="margin-bottom: 0.5rem; color: #00796b;">DevOps Certifications</h3>
+        <ul style="list-style-type: disc; padding-left: 1.5rem; font-weight: 500;">
+          <li>Docker Certified Associate</li>
+          <li>Kubernetes Administrator</li>
+          <li>AWS DevOps Engineer</li>
+          <li>Terraform Associate</li>
+          <li>Red Hat Certified Engineer</li>
+        </ul>
+      </aside>
+    </div>
+
+    <section class="section-box">
+      <h2><i class="fa-solid fa-list"></i> Popular DevOps Tools</h2>
+      <ul>
+        <li>Docker</li>
+        <li>Kubernetes</li>
+        <li>Jenkins</li>
+        <li>Git</li>
+        <li>Prometheus & Grafana</li>
+      </ul>
+    </section>
+
+    <section class="section-box">
+      <h2><i class="fa-solid fa-table"></i> Tool Comparison Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>Category</th>
+            <th>Used For</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Docker</td>
+            <td>Containerization</td>
+            <td>Packaging applications</td>
+          </tr>
+          <tr>
+            <td>Jenkins</td>
+            <td>CI/CD</td>
+            <td>Automation pipelines</td>
+          </tr>
+          <tr>
+            <td>Terraform</td>
+            <td>IaC</td>
+            <td>Infrastructure automation</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="iframe-section">
+      <h2>What is DevOps?</h2>
+      <iframe src="https://en.wikipedia.org/wiki/DevOps" 
+              title="DevOps Wikipedia Page"
+              width="100%" 
+              height="500px" 
+              style="border: 2px solid #00d1b2; border-radius: 10px;"
+              loading="lazy">
+      </iframe>
+    </section>
+  </main>
+  <article class="devops-article">
+    <h2>Understanding the DevOps Lifecycle</h2>
+    <p>
+      <strong>DevOps</strong> is a combination of <em>development</em> and <em>operations</em> that emphasizes collaboration, automation, and integration between software developers and IT operations teams. 
+    </p>
+    <p>
+      The lifecycle typically includes stages such as <span class="highlight">Plan</span>, <span class="highlight">Develop</span>, <span class="highlight">Build</span>, <span class="highlight">Test</span>, <span class="highlight">Release</span>, <span class="highlight">Deploy</span>, <span class="highlight">Operate</span>, and <span class="highlight">Monitor</span>. Each stage plays a crucial role in achieving continuous delivery and continuous integration (CI/CD).
+    </p>
+    <p>
+      DevOps aims to reduce the software development lifecycle and provide high software quality. It leverages tools like <strong>Git</strong>, <strong>Docker</strong>, <strong>Jenkins</strong>, <strong>Kubernetes</strong>, and <strong>Ansible</strong> to automate processes and streamline workflows.
+    </p>
+  </article>
+
+  <footer>
+    <p>&copy; 2025 DevOps Tools Hub. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>
